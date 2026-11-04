@@ -1,0 +1,73 @@
+---
+title: "目录"
+slug: "contents"
+collection: "pages"
+date: "2026-11-02T13:59:53.245Z"
+updated: "2026-11-03T14:10:16.977Z"
+---
+
+### 《独自迎战：一场没有硝烟的较量》
+
+*反软暴⼒、反团伙跟踪⼿册，适⽤于社区、职场、学校、公共场合以及互联⽹*
+
+## 目录
+
+#### 序言
+
+#### 第一章 何为软暴力团伙跟踪？
+
+[1.1 软暴力团伙跟踪的定义](https://anti.org.cn/posts/chapter-one-what-is-gang-stalking)
+
+[1.2 软暴力团伙跟踪的社会工程架构](https://anti.org.cn/posts/chapter-one-part-two-solical-engineering)
+
+[1.3 新秩序下的团伙跟踪](https://anti.org.cn/posts/chapter-one-gang-stalking-new)
+
+#### 第二章 谁会成为目标，以及为何成为目标
+
+[2.1 “目标个体”（TI）：应运而生的标签](https://anti.org.cn/posts/chapter-two-targeted-individual)
+
+[2.2 受害者原型之一：业内爆料者](https://anti.org.cn/posts/chapter-two-ti-victim-prototypes)
+
+#### 第三章 软暴力团伙跟踪如何运作
+
+[3.1 街头表演与刻意编排的对话](https://anti.org.cn/posts/chapter-three-how-gang-stalking-works-street-theater)
+
+[3.2 噪音骚扰、情绪触发与感官操控](https://anti.org.cn/posts/chapter-three-noise-harassment)
+
+[3.3 医疗煤气灯效应与精神病学定性](https://anti.org.cn/posts/chapter-three-medical-gaslighting)
+
+[3.4 伪基站、监控技术与物联网渗透](https://anti.org.cn/posts/chapter-three-fake-base-stations)
+
+[3.5 人格诋毁与社群抹黑](https://anti.org.cn/posts/chapter-three-character-defamation)
+
+[3.6 网络跟踪与人工智能伪造虚假信息](https://anti.org.cn/posts/chapter-three-online-stalking-ai-fake)
+
+[3.7 操纵社工、医生及专业工作者作为道德武器](https://anti.org.cn/posts/chapter-three-moral-weapons)
+
+#### 第四章 对目标对象的身心摧毁
+
+[4.1 孤立、精神耗竭与诱发偏执](https://anti.org.cn/posts/chapter-four-spiritual-isolation)
+
+[4.2 被武器化的精神病学以及情绪崩溃](https://anti.org.cn/posts/chapter-four-psychiary-collapse)
+
+[4.3 经济绞杀与就业破坏](https://anti.org.cn/posts/chapter-four-economic-suffocation)
+
+[4.4 通过亲近之人实施情感胁迫](https://anti.org.cn/posts/chapter-four-emotional-coercion)
+
+[4.5 斯塔西模式：心理操控](https://anti.org.cn/posts/chapter-four-stasi-operations)
+
+#### 第五章 抵抗策略：在这套骚扰体系中自保
+
+[5.1 认清结构：团伙软暴力骚扰背后的真相](https://anti.org.cn/posts/chapter-five-truth-behind-harassment)
+
+[5.2 构建安全的社交与数字网络](https://anti.org.cn/posts/chapter-five-secure-social-network)
+
+[5.3 记录取证、可信度与法律准备](https://anti.org.cn/posts/chapter-five-collect-evidence)
+
+[5.4 辨别真正盟友与潜伏人员](https://anti.org.cn/posts/chapter-five-identify-friends-foe)
+
+[5.5 策略性沉默与战术性不服从](https://anti.org.cn/posts/chapter-five-say-no)
+
+[5.6 系统性软暴力压迫下的信念、理智与力量](https://anti.org.cn/posts/chapter-five-faith-power)
+
+(待续)
