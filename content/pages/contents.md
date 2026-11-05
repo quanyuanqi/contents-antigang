@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-05T07:43:39.212Z"
+updated: "2026-11-05T13:20:28.565Z"
 ---
 
 ### 《独自迎战：一场没有硝烟的较量》
@@ -22,7 +22,7 @@ updated: "2026-11-05T07:43:39.212Z"
 
 [1.2 软暴力团伙跟踪的社会工程架构](https://anti.org.cn/posts/chapter-one-part-two-solical-engineering)
 
-[1.3 新秩序下的团伙跟踪](https://anti.org.cn/posts/chapter-one-gang-stalking-new)
+[1.3 ](https://anti.org.cn/posts/chapter-one-gang-stalking-new)[团伙跟踪犯罪的新变化](https://anti.org.cn/posts/chapter-one-gang-stalking-new)
 
 #### 第二章 谁会成为目标，以及为何成为目标
 
