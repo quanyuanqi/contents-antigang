@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-03T14:10:16.977Z"
+updated: "2026-11-05T07:43:39.212Z"
 ---
 
 ### 《独自迎战：一场没有硝烟的较量》
@@ -13,6 +13,8 @@ updated: "2026-11-03T14:10:16.977Z"
 ## 目录
 
 #### 序言
+
+#### [引言](https://anti.org.cn/posts/book-introduction)[ 警惕组织化软暴力团伙跟踪犯罪](https://anti.org.cn/posts/book-introduction)
 
 #### 第一章 何为软暴力团伙跟踪？
 
