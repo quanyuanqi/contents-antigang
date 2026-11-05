@@ -3,7 +3,7 @@ title: "第三章 3.4 伪基站、监控技术与物联网渗透"
 slug: "chapter-three-fake-base-stations"
 collection: "posts"
 date: "2026-11-03T06:19:24.656Z"
-updated: "2026-11-05T08:59:22.071Z"
+updated: "2026-11-05T09:58:15.309Z"
 excerpt: "在这套体系之下，软暴力受害者再也看不到任何加害者，却能持续、从四面八方感受到他们的存在。"
 ---
 
