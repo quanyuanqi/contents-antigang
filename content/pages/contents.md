@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-07T11:50:04.696Z"
+updated: "2026-11-07T12:58:17.867Z"
 ---
 
 ### 《独自迎战：一场没有硝烟的较量》
@@ -52,7 +52,7 @@ updated: "2026-11-07T11:50:04.696Z"
 
 [4.1 孤立、精神耗竭与诱发偏执](https://anti.org.cn/posts/chapter-four-spiritual-isolation)
 
-[4.2 被武器化的精神病学以及情绪崩溃](https://anti.org.cn/posts/chapter-four-psychiary-collapse)
+[4.2 被武器化的精神病学](https://anti.org.cn/posts/chapter-four-psychiary-collapse)
 
 [4.3 经济绞杀与就业破坏](https://anti.org.cn/posts/chapter-four-economic-suffocation)
 
