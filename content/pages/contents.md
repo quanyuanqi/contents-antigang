@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-05T13:20:28.565Z"
+updated: "2026-11-07T11:50:04.696Z"
 ---
 
 ### 《独自迎战：一场没有硝烟的较量》
@@ -29,6 +29,8 @@ updated: "2026-11-05T13:20:28.565Z"
 [2.1 “目标个体”（TI）：应运而生的标签](https://anti.org.cn/posts/chapter-two-targeted-individual)
 
 [2.2 受害者原型之一：业内爆料者](https://anti.org.cn/posts/chapter-two-ti-victim-prototypes)
+
+[2.3 成为团伙跟踪目标受害人之后](https://anti.org.cn/posts/chapter-two-after-targeted)
 
 #### 第三章 软暴力团伙跟踪如何运作
 
