@@ -3,20 +3,20 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-07T12:58:17.867Z"
+updated: "2026-11-08T03:17:48.987Z"
 ---
 
-### 《独自迎战：一场没有硝烟的较量》
+### 《独自迎战：软暴力团伙跟踪自救手册》
 
-*反软暴⼒、反团伙跟踪⼿册，适⽤于社区、职场、学校、公共场合以及互联⽹*
+*反软暴⼒、反团伙跟踪指南，适⽤于社区、职场、学校、公共场合以及互联⽹*
 
-## 目录
+### 目录
 
-#### 序言
+### 序言
 
-#### [引言](https://anti.org.cn/posts/book-introduction)[ 警惕组织化软暴力团伙跟踪犯罪](https://anti.org.cn/posts/book-introduction)
+### [引言](https://anti.org.cn/posts/book-introduction)[ 警惕组织化软暴力团伙跟踪犯罪](https://anti.org.cn/posts/book-introduction)
 
-#### 第一章 何为软暴力团伙跟踪？
+### 第一章 何为软暴力团伙跟踪？
 
 [1.1 软暴力团伙跟踪的定义](https://anti.org.cn/posts/chapter-one-what-is-gang-stalking)
 
@@ -24,7 +24,7 @@ updated: "2026-11-07T12:58:17.867Z"
 
 [1.3 ](https://anti.org.cn/posts/chapter-one-gang-stalking-new)[团伙跟踪犯罪的新变化](https://anti.org.cn/posts/chapter-one-gang-stalking-new)
 
-#### 第二章 谁会成为目标，以及为何成为目标
+### 第二章 谁会成为目标，以及为何成为目标
 
 [2.1 “目标个体”（TI）：应运而生的标签](https://anti.org.cn/posts/chapter-two-targeted-individual)
 
@@ -32,7 +32,7 @@ updated: "2026-11-07T12:58:17.867Z"
 
 [2.3 成为团伙跟踪目标受害人之后](https://anti.org.cn/posts/chapter-two-after-targeted)
 
-#### 第三章 软暴力团伙跟踪如何运作
+### 第三章 软暴力团伙跟踪如何运作
 
 [3.1 街头表演与刻意编排的对话](https://anti.org.cn/posts/chapter-three-how-gang-stalking-works-street-theater)
 
@@ -48,7 +48,7 @@ updated: "2026-11-07T12:58:17.867Z"
 
 [3.7 操纵社工、医生及专业工作者作为道德武器](https://anti.org.cn/posts/chapter-three-moral-weapons)
 
-#### 第四章 对目标对象的身心摧毁
+### 第四章 对目标对象的身心摧毁
 
 [4.1 孤立、精神耗竭与诱发偏执](https://anti.org.cn/posts/chapter-four-spiritual-isolation)
 
@@ -60,7 +60,7 @@ updated: "2026-11-07T12:58:17.867Z"
 
 [4.5 斯塔西模式：心理操控](https://anti.org.cn/posts/chapter-four-stasi-operations)
 
-#### 第五章 抵抗策略：在这套骚扰体系中自保
+### 第五章 抵抗策略：在这套骚扰体系中自保
 
 [5.1 认清结构：团伙软暴力骚扰背后的真相](https://anti.org.cn/posts/chapter-five-truth-behind-harassment)
 
