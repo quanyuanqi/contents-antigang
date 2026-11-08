@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-08T03:17:48.987Z"
+updated: "2026-11-08T03:39:16.559Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -14,7 +14,7 @@ updated: "2026-11-08T03:17:48.987Z"
 
 ### 序言
 
-### [引言](https://anti.org.cn/posts/book-introduction)[ 警惕组织化软暴力团伙跟踪犯罪](https://anti.org.cn/posts/book-introduction)
+### [引言](https://anti.org.cn/posts/book-introduction)[ 警惕软暴力团伙跟踪犯罪](https://anti.org.cn/posts/book-introduction)
 
 ### 第一章 何为软暴力团伙跟踪？
 
