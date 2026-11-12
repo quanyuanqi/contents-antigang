@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-10T08:50:47.134Z"
+updated: "2026-11-12T07:44:34.649Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -74,10 +74,10 @@ updated: "2026-11-10T08:50:47.134Z"
 
 [5.6 系统性软暴力压迫下的信念、理智与力量](https://anti.org.cn/posts/chapter-five-faith-power)
 
-### 第六章 软暴力团伙跟踪犯罪手段的心理学分析
+### 第六章 软暴力团伙跟踪犯罪的心理学分析
 
 [6.1 神经语言编程（NLP）](https://anti.org.cn/posts/chapter-six-nlp)
 
 [6.2 象征主义的潜意识攻击](https://anti.org.cn/posts/chapter-six-symbolism)
 
-(待续)
+[6.3 跟踪团伙犯罪者心理画像](https://anti.org.cn/posts/chapter-six-stalker-profiles)
