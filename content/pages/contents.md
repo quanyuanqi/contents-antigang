@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-15T13:25:13.266Z"
+updated: "2026-11-15T13:28:02.739Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -87,3 +87,5 @@ updated: "2026-11-15T13:25:13.266Z"
 ### 第七章 团伙跟踪受害者心理重建
 
 [7.1 我命由我不由天](https://anti.org.cn/posts/chapter-seven-ti-psychological-reconstruction)
+
+7.2 知其不可奈何而安之若命
