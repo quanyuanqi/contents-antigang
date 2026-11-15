@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-12T12:42:59.547Z"
+updated: "2026-11-15T12:38:44.793Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -23,6 +23,8 @@ updated: "2026-11-12T12:42:59.547Z"
 [1.2 软暴力团伙跟踪的社会工程架构](https://anti.org.cn/posts/chapter-one-part-two-solical-engineering)
 
 [1.3 ](https://anti.org.cn/posts/chapter-one-gang-stalking-new)[团伙跟踪犯罪的新变化](https://anti.org.cn/posts/chapter-one-gang-stalking-new)
+
+[1.4 团伙跟踪犯罪的经济成本](https://anti.org.cn/posts/chapter-one-gang-stalking-costs)
 
 ### 第二章 谁会成为目标，以及为何成为目标
 
