@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-16T05:21:58.012Z"
+updated: "2026-11-16T09:50:20.675Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -52,7 +52,7 @@ updated: "2026-11-16T05:21:58.012Z"
 
 ### 第四章 对目标对象的身心摧毁
 
-[4.1 孤立、精神耗竭与诱发偏执](https://anti.org.cn/posts/chapter-four-spiritual-isolation)
+[4.1 社会孤立、精神耗竭与诱发偏执](https://anti.org.cn/posts/chapter-four-spiritual-isolation)
 
 [4.2 被武器化的精神病学](https://anti.org.cn/posts/chapter-four-psychiary-collapse)
 
