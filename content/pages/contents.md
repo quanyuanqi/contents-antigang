@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-16T09:50:20.675Z"
+updated: "2026-11-19T03:48:31.296Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -64,7 +64,7 @@ updated: "2026-11-16T09:50:20.675Z"
 
 ### 第五章 抵抗策略：在这套骚扰体系中自保
 
-[5.1 认清结构：团伙软暴力骚扰背后的真相](https://anti.org.cn/posts/chapter-five-truth-behind-harassment)
+[5.1 认清软暴力团伙金字塔式组织结构](https://anti.org.cn/posts/chapter-five-truth-behind-harassment)
 
 [5.2 ](https://anti.org.cn/posts/chapter-five-secure-social-network)[构建安全的社交与数字网络](https://anti.org.cn/posts/chapter-five-secure-social-network)
 
