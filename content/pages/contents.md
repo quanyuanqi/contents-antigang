@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-19T03:48:31.296Z"
+updated: "2026-11-19T14:07:09.512Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -22,7 +22,7 @@ updated: "2026-11-19T03:48:31.296Z"
 
 [1.2 软暴力团伙跟踪的社会工程架构](https://anti.org.cn/posts/chapter-one-part-two-solical-engineering)
 
-[1.3 ](https://anti.org.cn/posts/chapter-one-gang-stalking-new)[团伙跟踪犯罪的新变化](https://anti.org.cn/posts/chapter-one-gang-stalking-new)
+[1.3 团伙跟踪犯罪概览](https://anti.org.cn/posts/chapter-one-gang-stalking-new)
 
 [1.4 团伙跟踪犯罪的经济成本](https://anti.org.cn/posts/chapter-one-gang-stalking-costs)
 
