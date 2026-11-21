@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-19T14:07:09.512Z"
+updated: "2026-11-21T13:34:00.829Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -25,6 +25,8 @@ updated: "2026-11-19T14:07:09.512Z"
 [1.3 团伙跟踪犯罪概览](https://anti.org.cn/posts/chapter-one-gang-stalking-new)
 
 [1.4 团伙跟踪犯罪的经济成本](https://anti.org.cn/posts/chapter-one-gang-stalking-costs)
+
+[1.5 软暴力团伙跟踪的犯罪目标](https://anti.org.cn/posts/chapter-one-gang-stalking-goals)
 
 ### 第二章 谁会成为目标，以及为何成为目标
 
