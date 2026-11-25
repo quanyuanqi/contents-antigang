@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-23T01:26:06.311Z"
+updated: "2026-11-25T04:03:27.815Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -37,6 +37,8 @@ updated: "2026-11-23T01:26:06.311Z"
 [2.3 成为团伙跟踪目标受害人之后](https://anti.org.cn/posts/chapter-two-after-targeted)
 
 [2.4 软暴力团伙跟踪犯罪](https://anti.org.cn/posts/chapter-two-24-gang-stalking-cases)[受害者](https://anti.org.cn/posts/chapter-two-24-gang-stalking-cases)[案例](https://anti.org.cn/posts/chapter-two-24-gang-stalking-cases)
+
+[2.5 团伙跟踪犯罪配套黑产链条案例](https://anti.org.cn/posts/chapter-two-25-related-cases)
 
 ### 第三章 软暴力团伙跟踪如何运作
 
