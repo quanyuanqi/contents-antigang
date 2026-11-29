@@ -3,7 +3,7 @@ title: "第五章 5.1 认清软暴力团伙金字塔式组织结构"
 slug: "chapter-five-truth-behind-harassment"
 collection: "posts"
 date: "2026-11-03T12:47:24.937Z"
-updated: "2026-11-29T13:23:47.147Z"
+updated: "2026-11-29T13:29:09.667Z"
 excerpt: "团伙软暴力骚扰并非简单的街头犯罪，而是人为设计的非法社会控制，通过正式与非正式渠道同步运作。"
 ---
 
