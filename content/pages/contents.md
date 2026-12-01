@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-11-26T09:16:59.097Z"
+updated: "2026-12-01T13:55:05.954Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -83,6 +83,8 @@ updated: "2026-11-26T09:16:59.097Z"
 [5.5 策略性沉默与战术性不服从](https://anti.org.cn/posts/chapter-five-say-no)
 
 [5.6 系统性软暴力压迫下的信念、理智与力量](https://anti.org.cn/posts/chapter-five-faith-power)
+
+[5.7 个人安全防护参考](https://anti.org.cn/posts/chapter-five-anti-gang-stalking-skills)
 
 ### 第六章 软暴力团伙跟踪犯罪的心理学分析
 
