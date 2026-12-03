@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-12-03T06:11:11.095Z"
+updated: "2026-12-03T09:54:36.583Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -103,3 +103,9 @@ updated: "2026-12-03T06:11:11.095Z"
 [7.2 知其不可奈何而安之若命](https://anti.org.cn/posts/chapter-seven-accept-as-destiny)
 
 [7.3 乐天知命故不忧](https://anti.org.cn/posts/chapter-seven-free-from-anxiety)
+
+### 第八章 你不是一个人在战斗：司法制度、执法困难与法律救济
+
+8.1 团伙跟踪犯罪外国相关法律简析
+
+8.2 团伙跟踪犯罪中国相关法律简析
