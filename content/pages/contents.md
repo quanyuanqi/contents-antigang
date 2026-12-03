@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-12-01T13:55:05.954Z"
+updated: "2026-12-03T06:11:11.095Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -93,6 +93,8 @@ updated: "2026-12-01T13:55:05.954Z"
 [6.2 象征主义的潜意识攻击](https://anti.org.cn/posts/chapter-six-symbolism)
 
 [6.3 跟踪团伙犯罪者心理画像](https://anti.org.cn/posts/chapter-six-stalker-profiles)
+
+[6.4 团伙内部精神控制与团伙驯化体系](https://anti.org.cn/posts/chapter-six-64-mind-control)
 
 ### 第七章 团伙跟踪受害者心理重建
 
