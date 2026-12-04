@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-12-03T09:54:36.583Z"
+updated: "2026-12-04T06:00:41.969Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -104,8 +104,8 @@ updated: "2026-12-03T09:54:36.583Z"
 
 [7.3 乐天知命故不忧](https://anti.org.cn/posts/chapter-seven-free-from-anxiety)
 
-### 第八章 你不是一个人在战斗：司法制度、执法困难与法律救济
+### 第八章 软暴力团伙跟踪犯罪：司法制度、执法困难与法律救济
 
-8.1 团伙跟踪犯罪外国相关法律简析
+[8.1 ](https://anti.org.cn/posts/chapter-eight-81-us-stalking-laws)[美国团伙跟踪犯罪相关联邦法律与救济](https://anti.org.cn/posts/chapter-eight-81-us-stalking-laws)
 
-8.2 团伙跟踪犯罪中国相关法律简析
+8.2 中国团伙跟踪犯罪相关法律法规
