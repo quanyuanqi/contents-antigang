@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-12-04T06:00:41.969Z"
+updated: "2026-12-04T06:03:42.153Z"
 ---
 
 ### 《独自迎战：软暴力团伙跟踪自救手册》
@@ -109,3 +109,7 @@ updated: "2026-12-04T06:00:41.969Z"
 [8.1 ](https://anti.org.cn/posts/chapter-eight-81-us-stalking-laws)[美国团伙跟踪犯罪相关联邦法律与救济](https://anti.org.cn/posts/chapter-eight-81-us-stalking-laws)
 
 8.2 中国团伙跟踪犯罪相关法律法规
+
+附录：
+
+A1 美国联邦法：跟踪骚扰、骚扰及相关犯罪：
