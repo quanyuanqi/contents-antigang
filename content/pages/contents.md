@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-12-05T04:29:14.647Z"
+updated: "2026-12-05T05:13:52.115Z"
 ---
 
 ### 《看不见的围猎：有组织跟踪与骚扰的真相和应对手册》
@@ -111,6 +111,8 @@ updated: "2026-12-05T04:29:14.647Z"
 [8.2 欧洲反跟踪骚扰立法与受害人保护简介](https://anti.org.cn/posts/chapter-eight-82-eu-stalking-laws)
 
 [8.3 ](https://anti.org.cn/posts/chapter-eight-83-japan-stalking-laws)[日本跟踪骚扰相关法律法规](https://anti.org.cn/posts/chapter-eight-83-japan-stalking-laws)
+
+[8.4 韩国跟踪骚扰法律法规介绍](https://anti.org.cn/posts/chapter-eight-84-korea-stalking-laws)
 
 附录：
 
