@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-12-05T07:04:31.070Z"
+updated: "2026-12-06T02:41:09.208Z"
 ---
 
 ### 《看不见的围猎：有组织跟踪与骚扰的真相和应对手册》
@@ -118,6 +118,4 @@ updated: "2026-12-05T07:04:31.070Z"
 
 [8.6 中国台湾跟踪骚扰法律法规介绍](https://anti.org.cn/posts/chapter-eight-86-taiwan-stalking-laws)
 
-附录：
-
-A1 美国联邦法：跟踪骚扰、骚扰及相关犯罪：
+[8.7 中国团伙跟踪相关法律法规](https://anti.org.cn/posts/chapter-eight-87-china-stalking-laws)
