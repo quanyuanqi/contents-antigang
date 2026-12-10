@@ -3,8 +3,10 @@ title: "关于"
 slug: "about"
 collection: "pages"
 date: "2026-11-02T08:56:14.382Z"
-updated: "2026-12-10T11:46:39.310Z"
+updated: "2026-12-10T12:25:58.340Z"
 ---
+
+![gangstalking_and_organized.jpg](/_emdash/api/media/file/01M9FYM0CZ162ZBWR4XTX0CXC2.01M9FYM2595SD8EKGDXY2EYA6J.jpg)
 
 **《****隐形围猎：有组织软暴力与团伙跟踪的真相和应对手册****》｜***反有组织软暴力、反团伙跟踪在线公益社区。*
 
