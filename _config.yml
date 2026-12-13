@@ -1,0 +1,16 @@
+title: 反软暴力团伙跟踪内容镜像
+description: Published content mirror
+theme: jekyll-theme-minimal
+markdown: kramdown
+
+defaults:
+  - scope:
+      path: "content/posts"
+    values:
+      layout: default
+      permalink: /posts/:name/
+  - scope:
+      path: "content/pages"
+    values:
+      layout: default
+      permalink: /pages/:name/
