@@ -8,9 +8,9 @@ defaults:
       path: "content/posts"
     values:
       layout: default
-      permalink: /posts/:name/
+      permalink: /posts/:basename/
   - scope:
       path: "content/pages"
     values:
       layout: default
-      permalink: /pages/:name/
+      permalink: /pages/:basename/
