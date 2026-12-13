@@ -3,7 +3,7 @@ title: "目录"
 slug: "contents"
 collection: "pages"
 date: "2026-11-02T13:59:53.245Z"
-updated: "2026-12-10T11:53:34.645Z"
+updated: "2026-12-13T04:07:04.620Z"
 ---
 
 ### 《隐形围猎：有组织软暴力与团伙跟踪的真相和应对手册》
@@ -14,11 +14,11 @@ updated: "2026-12-10T11:53:34.645Z"
 
 ### 序言
 
-### [引言](https://anti.org.cn/posts/book-introduction)[ 警惕软暴力团伙跟踪犯罪](https://anti.org.cn/posts/book-introduction)
+### [引言](https://anti.org.cn/posts/book-introduction)[ 警惕有组织软暴力团伙跟踪犯罪](https://anti.org.cn/posts/book-introduction)
 
-### 第一章 何为软暴力团伙跟踪？
+### 第一章 何为有组织软暴力团伙跟踪？
 
-[1.1 软暴力团伙跟踪的定义](https://anti.org.cn/posts/chapter-one-what-is-gang-stalking)
+[1.1 有组织软暴力和团伙跟踪的定义](https://anti.org.cn/posts/chapter-one-what-is-gang-stalking)
 
 [1.2 软暴力团伙跟踪的社会工程架构](https://anti.org.cn/posts/chapter-one-part-two-solical-engineering)
 
