@@ -20,4 +20,3 @@ layout: default
 ---
 
 - [原目录页]({{ '/pages/contents/' | relative_url }})
-- [关于]({{ '/pages/about/' | relative_url }})
