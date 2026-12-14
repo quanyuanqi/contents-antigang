@@ -148,4 +148,4 @@ updated: "2026-11-28T13:02:59.612Z"
 
 *`参考来源：`*[*`最高人民法院网`*](https://www.court.gov.cn/zixun/xiangqing/499271.html)
 
-[**上一节：2.4 软暴力团伙跟踪犯罪受害者案例**](https://anti.org.cn/posts/chapter-two-24-gang-stalking-cases)
+[**上一节：2.4 软暴力团伙跟踪犯罪受害者案例**](https://www.stalking.cn/posts/chapter-two-24-gang-stalking-cases)
