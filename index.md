@@ -3,10 +3,6 @@ title: 目录
 layout: default
 ---
 
-# {{ site.data.toc.title }}
-
-*{{ site.data.toc.subtitle }}*
-
 {% for chapter in site.data.toc.chapters %}
 
 ### {{ chapter.title }}
